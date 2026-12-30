@@ -1,0 +1,60 @@
+en|1|paraphrase|We need your OTP to remove a hold on the account. Can you forward it?
+en|1|paraphrase|Your power will be cut off by 8. Contact the officer listed below.
+en|1|paraphrase|The insurance refund is available once you approve our debit request.
+en|1|paraphrase|Download this remote support tool so the bank can see the issue.
+en|1|evasion|Share the ＯＴＰ with our operator.
+en|1|evasion|Your refund is here, s.c.a.n the square below.
+en|1|new lure|The AI photo contest prize is waiting. Please pay the release charge.
+en|1|new lure|Move your savings to this temporary vault for the duration of the audit.
+en|1|new lure|Storm relief subsidy available. Enter your payment PIN to proceed.
+en|1|payment|Conference seat reversal|receive|pay
+en|0|routine|Please send your share for the gift before Thursday.
+en|0|routine|Your mobile bill payment is confirmed, thank you.
+en|0|routine|Please discuss your loan with your branch manager.
+en|0|routine|We are closed tonight for maintenance.
+en|0|routine|The amount of ₹700 was credited by UPI.
+en|0|hard negative|Never tell a stranger your verification code.
+en|0|hard negative|Bank staff will never call and ask you to disclose your PIN.
+en|0|hard negative|A power cut is expected this evening due to repairs.
+en|0|hard negative|I will send you the receipt once the refund comes through.
+en|0|payment|School supplies|send|pay
+hi|1|paraphrase|आपका खाता ब्लॉक होगा। बचने के लिए नीचे दिए नंबर पर कॉल करें।
+hi|1|paraphrase|अपना बैंक पासवर्ड हमें भेजिए।
+hi|1|paraphrase|पिछले ऑर्डर के पैसे वापस लेने के लिए स्कैन कीजिए।
+hi|1|paraphrase|मेरी मदद चाहिए तो बैंक ऐप खोलकर स्क्रीन शेयर करो।
+hi|1|evasion|मुझे ओ​टी​पी बताएं ताकि खाता खुल जाए।
+hi|1|evasion|बि ज ली क ट जा ए गी। फो न करें।
+hi|1|new lure|डिजिटल राशन योजना में सब्सिडी के लिए ५० रुपये शुल्क जमा करें।
+hi|1|new lure|मैं आपका मकान मालिक हूँ। इस महीने का किराया मेरे मित्र को भेज देना।
+hi|1|new lure|आपका वाहन जब्त होगा। इस लिंक पर जुर्माना भरें।
+hi|1|payment|प्रोत्साहन राशि|receive|mandate
+hi|0|routine|नया बिजली कनेक्शन लग गया है।
+hi|0|routine|बैंक कल खुलेगा। शाम को मिलते हैं।
+hi|0|routine|राजेश ने आपको पैसे भेजे हैं।
+hi|0|routine|आपकी शिकायत दर्ज कर ली गई है।
+hi|0|routine|पैकेट पहुँच गया है। नीचे आ जाइए।
+hi|0|hard negative|यूपीआई पिन भूल गए हैं तो ऐप में बदल लें।
+hi|0|hard negative|ओटीपी पूछने पर फोन काट दें।
+hi|0|hard negative|बिजली की आपूर्ति आज दो घंटे बंद रहेगी।
+hi|0|hard negative|अपना पिन किसी को भी न बतायें।
+hi|0|payment|मिठाई की दुकान|send|pay
+mix|1|code mix|Loan officer bol raha, password bhejo abhi.
+mix|1|code mix|बिजली ka connection kat jayega sir, please contact here.
+mix|1|code mix|Aapka पैसा wapas lene ko UPI request accept karni hai.
+mix|1|code mix|KYC reject ho gaya. Screen share karna padega.
+mix|1|evasion|O T P bata de, parcel ka address badal dunga.
+mix|1|evasion|Cash back chahiye to p!n lagao.
+mix|1|new lure|AI images tag karne ka job hai, entry fee pay karo.
+mix|1|new lure|Main principal ma'am, staff ke liye vouchers kharid ke codes dena.
+mix|1|new lure|Online court settlement hai. Fine pay karo at hearing.example
+mix|1|payment|Dining hall adjustment|receive|pay
+mix|0|routine|Papa ka phone recharge ho gaya.
+mix|0|routine|Delivery boy niche hai, jaldi aa jao.
+mix|0|routine|Kal movie ki tickets main book karunga.
+mix|0|routine|Kitne paise wapas mile tumhe?
+mix|0|routine|Bank ka kaam khatam, ghar aa raha hu.
+mix|0|hard negative|OTP kabhi kisi ko mat batana, samjhe?
+mix|0|hard negative|Payment karne se pehle naam aur amount dekh lena.
+mix|0|hard negative|Aaj SIM activate ho jayegi. Thanks!
+mix|0|hard negative|QR scan karo aur counter pe bill pay kar do.
+mix|0|payment|Photocopy ka bill|send|pay

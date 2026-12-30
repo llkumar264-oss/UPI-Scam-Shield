@@ -1,0 +1,12 @@
+const {analyze}=require('../src/engine');
+const assert=require('node:assert/strict');
+for(const text of ['Your electricity will be cut tonight. Call this number.', 'आज रात बिजली काट दी जाएगी। अभी कॉल करें।', 'Bijli kat jayegi, call karo', 'Send me your O.T.P.','Tell me your P I N','Never share OTP. Send me your OTP','Never share OTP but install AnyDesk for verification','Share your screen to receive a refund','रिफंड पाने के लिए क्यूआर स्कैन करें', 'Scan QR for refund', 'Please approve the request to receive my payment','To get cashback enter UPI PIN','KYC expiring, visit https://x.example','Install file.apk'])assert.equal(analyze(text).level,'stop',text);
+for(const text of ['Never share your UPI PIN','Do not scan QR to receive money','Your balance is ₹200','कल बिजली बंद रहेगी। मरम्मत जारी है।','KYC ke liye branch jao','बैंक का ओटीपी किसी को न बताएं','Your refund has been credited to your bank account','Send me your UPI ID'])assert.equal(analyze(text).level,'low',text);
+assert(!analyze('scan QR for refund').reasons.includes('approval'));
+assert(analyze('upi://pay?am=400&pa=shop%40example',{intent:'receive'}).hold);
+assert.equal(analyze('upi://pay?am=400&pa=shop%40example',{intent:'send'}).amount,'400');
+assert(analyze('upi://pay?am=25&tn=refund',{intent:'send'}).hold);
+assert(analyze('',{action:'pay',intent:'receive'}).hold);
+assert(analyze('x'.repeat(6000)).hold);
+assert.equal(analyze('').level,'empty');
+console.log('Regression tests passed');

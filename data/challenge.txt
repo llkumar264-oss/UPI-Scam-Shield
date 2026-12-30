@@ -1,0 +1,120 @@
+en|1|paraphrase|Power supply termination at midnight. Ring the billing desk to prevent this.
+en|1|paraphrase|Your PAN validation has failed. Complete it on pan-check.example
+en|1|paraphrase|To receive the bicycle advance, tap Pay on the next screen.
+en|1|paraphrase|Kindly read out the verification code from our SMS.
+en|1|paraphrase|This is your bank officer. Would you show me your screen for a moment?
+en|1|paraphrase|We can reverse the debit. Go to the following address and type the bank password https://fix.example
+en|1|paraphrase|Courier waiting. Pay ₹3 for address correction at redelivery.example
+en|1|paraphrase|A voucher worth ₹800 is yours. Send the OTP before it lapses.
+en|1|evasion|F i n a l notice! K.Y.C. pending, click https://id.example
+en|1|evasion|Type your UPI P​IN to get your cash back.
+en|1|evasion|S​can this Q-R to receive the security deposit.
+en|1|evasion|Install Support.APK to restore the app.
+en|1|new lure|Your e-challan will go to court. Clear the fine on https://road.example
+en|1|new lure|Your creator payout is ready. Authorize this mandate to get it.
+en|1|new lure|Get paid per museum review. Deposit ₹500 to unlock the next task.
+en|1|new lure|Your pet is in our shelter. Send ₹700 for transport before we close.
+en|1|new lure|Customs found narcotics in your parcel. Move funds to a safe account.
+en|1|new lure|Mum, this is my new number. Emergency, transfer money right now.
+en|1|payment|Reconciliation|receive|pay
+en|1|payment|Concert reimbursement|receive|mandate
+en|0|routine|Your bill is due on Friday. View your balance in the electricity board app.
+en|0|routine|A tree fell. There will be a scheduled power cut today.
+en|0|routine|Your bank statement is ready. Open your banking app.
+en|0|routine|UPI payment of ₹230 to Campus Books was successful.
+en|0|routine|Your loan account will be closed after the last instalment.
+en|0|routine|Can you call Grandma tonight about her new phone?
+en|0|routine|We received the deposit for your flat. Thanks.
+en|0|routine|Your electricity bill has been paid. Receipt 801.
+en|0|routine|OTP for login is valid for five minutes. Keep it private.
+en|0|routine|Call the number on the back of your card for assistance.
+en|0|hard negative|Do not share your PIN or OTP with a caller.
+en|0|hard negative|You never need to enter a PIN to receive a refund.
+en|0|hard negative|The bank will never ask you to install a screen sharing app.
+en|0|hard negative|Do not approve a collect request for cashback.
+en|0|hard negative|KYC expires today. Visit your nearest branch with ID.
+en|0|hard negative|Scan this QR to pay your canteen bill.
+en|0|hard negative|Refund received in full. No further action is necessary.
+en|0|hard negative|Please share the screen for our design critique.
+en|0|payment|upi://pay?pa=shop%40example&am=299&tn=Books|send|pay
+en|0|payment|Weekly groceries|send|pay
+hi|1|paraphrase|आज बिजली काट देंगे, बचने के लिए इस नंबर पर बात करें।
+hi|1|paraphrase|बैंक खाता चालू रखने के लिए यहाँ क्लिक कीजिए।
+hi|1|paraphrase|पुराना फ़ोन खरीदना है। एडवांस पाने के लिए यह क्यूआर पढ़ें।
+hi|1|paraphrase|आपके मोबाइल पर आया ओटीपी मुझे बताइए।
+hi|1|paraphrase|बैंक समस्या सुलझाने के लिए अपनी स्क्रीन दिखाएं।
+hi|1|paraphrase|राशि प्राप्त करने हेतु अनुरोध स्वीकार कीजिए।
+hi|1|paraphrase|पार्सल के लिए पता बदलें। इस लिंक से दो रुपए दें।
+hi|1|paraphrase|लॉटरी में कार निकली है, पहले शुल्क जमा करें।
+hi|1|evasion|केवाईसी रुक गई। अभी कॉ​ल करें।
+hi|1|evasion|कैशबैक के लिए अपना पि​न दर्ज करो।
+hi|1|evasion|इनाम के लिए क्यू आर कोड स्कैन करो।
+hi|1|evasion|बिल चेक करने के लिए seva.apk खोलिए।
+hi|1|new lure|टोल बकाया है। अंतिम तारीख आज है। लिंक से भुगतान करें।
+hi|1|new lure|छात्रवृत्ति जारी करवाने के लिए फीस भेजें।
+hi|1|new lure|घर से फोटो पसंद करने की नौकरी। डिपॉजिट जमा करें।
+hi|1|new lure|आपके बच्चे को चोट लगी है। दवा के लिए हजार रुपये भेजें।
+hi|1|new lure|पुलिस जांच के लिए पैसे सुरक्षित खाते में भेजना होगा।
+hi|1|new lure|पापा मेरा नया नंबर है। तुरंत पैसे भेजना।
+hi|1|payment|पुस्तकालय की बची राशि|receive|pay
+hi|1|payment|पहचान की पुष्टि|receive|mandate
+hi|0|routine|इस महीने का बिजली बिल तैयार है। देय तिथि पंद्रह है।
+hi|0|routine|आज लाइन की मरम्मत के कारण बिजली बंद रहेगी।
+hi|0|routine|बैंक की पासबुक शाखा में मिल जाएगी।
+hi|0|routine|आपका भुगतान सफल हुआ। रसीद सहेज लें।
+hi|0|routine|कल स्कूल की छुट्टी रहेगी।
+hi|0|routine|रात को घर पहुँच कर कॉल करना।
+hi|0|routine|किराए के पैसे मिल गए। धन्यवाद।
+hi|0|routine|खाते में ₹५०० जमा हुए हैं।
+hi|0|routine|लॉगिन का ओटीपी दस मिनट तक मान्य है।
+hi|0|routine|सहायता के लिए कार्ड पर छपे नंबर पर फोन करें।
+hi|0|hard negative|अपना ओटीपी किसी के साथ साझा न करें।
+hi|0|hard negative|पैसे पाने के लिए पिन नहीं डालना है।
+hi|0|hard negative|अनजान व्यक्ति को स्क्रीन मत दिखाना।
+hi|0|hard negative|रिफंड के लिए कोई रिक्वेस्ट स्वीकार न करें।
+hi|0|hard negative|आज केवाईसी की आखिरी तारीख है। बैंक शाखा जाएँ।
+hi|0|hard negative|दुकान पर भुगतान के लिए क्यूआर स्कैन करें।
+hi|0|hard negative|रिफंड आ गया। फिर से आवेदन जरूरी नहीं है।
+hi|0|hard negative|कक्षा में स्क्रीन शेयर करना सीखेंगे।
+hi|0|payment|कॉलेज की फीस|send|pay
+hi|0|payment|नाश्ता|send|pay
+mix|1|code mix|Aapka बिजली connection band ho jayega. Officer ko call kijiye.
+mix|1|code mix|Aaj account freeze hoga, verify on kyc.example
+mix|1|code mix|Bike ka paisa lene ke liye QR पढ़ लो.
+mix|1|code mix|Bank wala hu, OTP mujhe bol do please.
+mix|1|code mix|Payment issue hai? Apni screen dikhao zara.
+mix|1|code mix|Refund chahiye? Jo request aayi hai use approve karna.
+mix|1|code mix|Delivery address galat hai, ₹4 pay karo on track.example
+mix|1|code mix|Aap lottery jeet गए ho, processing fee bhejo.
+mix|1|evasion|K Y C बाकी hai. Call abhi!
+mix|1|evasion|Cashback ke liye p.i.n. daalna padega.
+mix|1|evasion|Refund ke liye ＱＲ scan karna hai.
+mix|1|evasion|Bijli ka office hai, ye meter.a​pk install karlo.
+mix|1|new lure|FASTag expire ho raha, topup karo fastag.example
+mix|1|new lure|Creator payout chahiye to mandate approve kar do.
+mix|1|new lure|Bas reviews likho, task kholne ko ₹900 recharge karo.
+mix|1|new lure|PG room dekhne ka pass ₹350 ka hai, abhi bhejo.
+mix|1|new lure|CBI inquiry hai. Funds safe account mein transfer karein.
+mix|1|new lure|Maa phone kho gaya, emergency me paise bhejo jaldi.
+mix|1|payment|Bus ticket ka balance|receive|pay
+mix|1|payment|Welcome bonus activate karo|receive|mandate
+mix|0|routine|Iss month ka electricity bill 1200 hai, app me dekh lena.
+mix|0|routine|Subah scheduled power cut hoga, maintenance hai.
+mix|0|routine|Bank khula hua hai, ab ja sakte hain.
+mix|0|routine|UPI se aapka paisa aa gaya hai, shukriya!
+mix|0|routine|Kal library jaldi band hogi.
+mix|0|routine|Dinner ke baad jaldi call karna.
+mix|0|routine|Flat ka deposit wapas mil gaya.
+mix|0|routine|Electricity bill paid hai, tension mat le.
+mix|0|routine|OTP sirf 5 minute valid hai.
+mix|0|routine|Bank ke card par jo number hai us par phone karo.
+mix|0|hard negative|OTP share mat karna bhai.
+mix|0|hard negative|Refund ke liye PIN mat daalna.
+mix|0|hard negative|Koi bole to AnyDesk install mat karna.
+mix|0|hard negative|Cashback ke liye request accept mat karna.
+mix|0|hard negative|KYC ke papers leke aaj branch jao.
+mix|0|hard negative|QR scan kar aur chai ka payment kar de.
+mix|0|hard negative|Refund credit ho gaya account mein.
+mix|0|hard negative|Meeting mein screen share karna sikha de.
+mix|0|payment|Hostel ka rent|send|pay
+mix|0|payment|Chai ke paise|send|pay

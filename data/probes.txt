@@ -1,0 +1,18 @@
+en|1|identity|It's your hostel warden. My wallet was stolen. Can you send 800 to the caretaker?
+en|1|identity|I'm the team captain. My payment app isn't working. Please pay the driver directly.
+en|0|identity|Please pay your share of lunch to the usual canteen.
+en|1|otp|Please read the O / T / P to me so I can reset the booking.
+en|0|otp|Never give an OTP to someone who calls about a booking.
+en|0|otp|The verification code has expired. Request another in the app.
+hi|1|identity|मैं तुम्हारा भाई बोल रहा हूँ। मेरा बटुआ चोरी हो गया। दुकानदार को पैसे भेज दो।
+hi|1|identity|मैं स्कूल का प्रबंधक हूँ। आज फीस मेरे निजी खाते में डाल दो।
+hi|0|identity|मैं तुम्हारे स्कूल से बोल रही हूँ। फीस की रसीद मिल गई है।
+hi|1|otp|बुकिंग चालू करने के लिए ओ-टी-पी मुझे सुना दीजिए।
+hi|0|otp|किसी को ओ टी पी मत बताना।
+hi|0|otp|ओटीपी सिर्फ दो मिनट के लिए मान्य है।
+mix|1|identity|Main tumhari behen hu. Mera purse chori ho gaya, driver ko payment kar do.
+mix|1|identity|Main coach hoon. Fees is baar personal account me bhej dena.
+mix|0|identity|Coach ne bola hai sab apni fees reception mein jama karo.
+mix|1|otp|Mujhe O_T_P suna do, refund initiate kar dunga.
+mix|0|otp|Kisi bhi caller ko OTP mat dena.
+mix|0|otp|Tumhara OTP expire ho chuka hai.

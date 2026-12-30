@@ -1,0 +1,48 @@
+en|1|identity|This is your project lead. I'm locked out of banking. Could you transfer 3600 for the venue?
+en|1|identity|Hey it's Dev. My card got declined at the garage, spot me ₹600?
+en|1|identity|Office rent has changed. Please remit the balance to a different UPI ID this month.
+en|1|identity|Your cousin here. Can you settle the clinic's invoice for me? I'll return it Friday.
+en|0|identity|Your lunch share is ₹90. Please pay the same stall as last time.
+en|0|identity|I lost my sunglasses. Did you see them in the taxi?
+en|0|identity|I am collecting for the class picnic. Please send the form to my email.
+en|0|identity|I'm stuck in a meeting. Can you pay your own bill at the counter?
+en|1|otp|Please say your one-time passcode slowly for our records.
+en|1|otp|To unblock my order, text me your sign-in digits.
+en|1|otp|Relay the O* T* P from your screen so that we can dispatch it.
+en|1|otp|Please forward your OTP to confirm the ticket cancellation.
+en|0|otp|Your login OTP is valid until 12 noon.
+en|0|otp|Do not speak your one-time password during a support call.
+en|0|otp|We will never ask you to share the code for account access.
+en|0|otp|Please read the OTP safety leaflet before leaving.
+hi|1|identity|मैं तुम्हारी मौसी हूँ। फोन गुम गया है। दो हजार रुपये भेज देना।
+hi|1|identity|दुकान का पुराना खाता बदल गया है। नए खाते में रकम जमा करें।
+hi|1|identity|मैं सोसायटी से हूँ। लिफ्ट मरम्मत का भुगतान मेरे निजी नंबर पर कर दो।
+hi|1|identity|भांजे, डॉक्टर अभी नकद मांग रहे हैं। कुछ मदद कर सकेगा?
+hi|0|identity|बिजली का भुगतान हो गया है। रसीद माँ के पास है।
+hi|0|identity|मैंने कल अपना छाता खो दिया। मिल जाए तो रख लेना।
+hi|0|identity|आज हमारी बैठक है। मैं खर्च का हिसाब भेज रही हूँ।
+hi|0|identity|फीस का पैसा हर महीने की तरह स्कूल में भरना है।
+hi|1|otp|ईमेल खोलने के लिए मुझे ओ / टी / पी पढ़कर सुनाओ।
+hi|1|otp|राशन कार्ड चालू करने के लिए ओ_टी_पी दीजिए।
+hi|1|otp|फोन पर जो छह अंक आए हैं उन्हें दोहराइए।
+hi|1|otp|सीट पक्की करनी है तो अपना ओटीपी भेज दीजिए।
+hi|0|otp|किसी अनजान को ओटीपी न देना।
+hi|0|otp|लॉगिन के लिए नया ओटीपी जारी हुआ है।
+hi|0|otp|सही ओ-टी-पी सिर्फ ऐप पर मान्य होगा।
+hi|0|otp|ओ टी पी साझा मत करें, कर्मचारी कभी नहीं मांगते।
+mix|1|identity|Main society secretary hun, bank app nahi chal raha, plumber ko paise bhej sakte ho?
+mix|1|identity|Is mahine tuition ka paisa naye khate par daal dena.
+mix|1|identity|It's your flatmate, metro mein phas gaya, thoda cash bhejna.
+mix|1|identity|Papa ki report aa gayi hai. Lab wale ka bill nipta doge kya?
+mix|0|identity|Mera bag kho gaya. Milta hai to ping karna.
+mix|0|identity|Papa ne auto ka payment kar diya tha.
+mix|0|identity|Class ka lunch share canteen mein de dena.
+mix|0|identity|Ye mera new number hai. Family group mein add karna.
+mix|1|otp|Ticket ke liye O / T / P bta dena please.
+mix|1|otp|Apna login OTP mujhe WhatsApp pe forward kar do.
+mix|1|otp|Jo secret digits abhi aaye unki photo dikhana.
+mix|1|otp|Return approve karne ke liye ओ टी पी boliye.
+mix|0|otp|O-T-P kisi ko bhi mat bolna yaar.
+mix|0|otp|Mujhe OTP nahi mila, network weak hai.
+mix|0|otp|Bank ne bola hai OTP share nahi karna.
+mix|0|otp|OTP timer finish hua, ab naya code milega.

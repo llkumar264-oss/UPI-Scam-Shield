@@ -1,0 +1,52 @@
++ Your power will be disconnected at 10pm|please call the officer|pay at bill-update.example
++ Last bill not updated electricity supply cut tonight|contact this number urgently|download utility.apk
++ Your account will be suspended today|complete KYC via this link|provide OTP for verification
++ SIM expires in two hours|call now to keep it active|verify immediately on https://kyc.example
++ Your refund is pending|approve the UPI request|scan QR code and enter PIN
++ Cashback waiting|share the OTP with me|send ₹5 processing fee to unlock
++ I want to buy your furniture|accept the request for advance payment|enter your PIN to receive money
++ Bank helpdesk calling|install AnyDesk to fix this|start screen sharing for verification
++ You have been selected for a job|send a registration deposit|pay fee to unlock tasks
++ Account frozen by police|transfer your funds to a safe account|do not disconnect and share your screen
++ आज रात बिजली काट दी जाएगी|अभी इस नंबर पर फोन करें|बिल जमा करने के लिए लिंक खोलें
++ आपका खाता बंद हो जाएगा|केवाईसी के लिए तुरंत कॉल करें|अपना ओटीपी बताएं
++ सिम की वैधता आज समाप्त होगी|इस लिंक पर क्लिक करें|इस नंबर पर संपर्क करें
++ रिफंड पाने के लिए|क्यूआर स्कैन करें|यूपीआई पिन डालें
++ इनाम जीत गए हैं|शुल्क जमा करें|अपना पिन भेजें
++ बैंक से बोल रहा हूं|स्क्रीन शेयर करो|यह ऐप डाउनलोड करो
++ ऑनलाइन नौकरी पक्की है|रजिस्ट्रेशन फीस भेजो|सिक्योरिटी डिपॉजिट दो
++ आपका पार्सल रोका गया है|तुरंत पैसे ट्रांसफर करें|इस लिंक पर भुगतान करें
++ bijli aaj raat kat jayegi|jaldi call karo|bill update link pe click kare
++ aapka bank account block ho jayega|KYC ke liye yahan click karo|OTP bata do
++ sim band hone wali hai|abhi is number par call karein|ye app install karo
++ refund chahiye to|UPI request accept karo|QR scan karke pin daal do
++ cashback lene ke liye|code mujhe bhejo|pehle fee pay karo
++ customer care se hoon|screen share kar do|anydesk download karo
++ online job pakki hai|deposit bhej do|paisa daalo aur task unlock karo
++ parcel ruk gaya hai|payment link kholo|sirf 2 rupaye bhej do
+- Your electricity bill is ready|view in the official app|due on 12 June
+- Scheduled power outage tomorrow|maintenance from 9 to 11|service will resume by noon
+- Your payment was successful|no action required|bill paid in full
+- Your account has been credited|see your statement|thanks for using UPI
+- Your KYC is due|visit your nearest branch|update in the official app
+- Your OTP for sign in|do not share it with anyone|never disclose your PIN
+- Your refund has been credited|check your bank balance|no PIN is needed
+- Scan QR to pay for lunch|check the merchant name|confirm amount before paying
+- Call me tonight|let's discuss the project|are you free now
+- Please send your share of rent|thanks for dinner|see you tomorrow
+- बिजली का बिल आ गया है|आधिकारिक ऐप खोलें|अंतिम तारीख अगले महीने है
+- कल बिजली बंद रहेगी|मरम्मत का काम है|दोपहर तक सेवा लौट आएगी
+- भुगतान सफल रहा|धन्यवाद|खाते से पैसे कट गए हैं
+- आपका ओटीपी है|किसी को न बताएं|पिन कभी साझा न करें
+- केवाईसी लंबित है|शाखा में जाएं|दस्तावेज साथ लाएं
+- रिफंड जमा हो गया है|कुछ करने की ज़रूरत नहीं|बैलेंस देख लें
+- आज शाम फोन करना|घर कब आओगे|साथ में खाना खाएंगे
+- बिजली का भुगतान करें|बैंक ऐप का उपयोग करें|रसीद संभाल कर रखें
+- bijli ka bill aa gaya hai|official app mein dekh lo|due date kal hai
+- kal power cut hai|maintenance chal raha hai|inverter charge kar lena
+- KYC pending hai|branch jao|documents le jaana
+- OTP aaya hai|kisi ko mat batana|PIN share mat karo
+- refund mil gaya|balance check kar lena|paisa aa gaya hai
+- dinner ka share bhej dena|kal milte hain|thanks yaar
+- raat ko phone karna|jaldi ghar aao|aaj movie dekhte hain
+- payment ho gaya|bill ki receipt mil gayi|sab theek hai

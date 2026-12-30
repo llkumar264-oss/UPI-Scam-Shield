@@ -1,0 +1,9 @@
+{
+  "hash": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "train": 4466,
+  "test": 1108,
+  "tp": 138,
+  "tn": 953,
+  "fp": 3,
+  "fn": 14
+}

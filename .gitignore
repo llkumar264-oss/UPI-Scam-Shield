@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.pfx
+*.zip
+*.pptx
+.DS_Store
+Thumbs.db
+site/Brief.html
+test/*-results.json
+data/final.txt
+data/SMSSpamCollection

@@ -1,0 +1,36 @@
+<article class="brief card">
+<h2>UPI Scam Shield · Pre-event research v1.2</h2>
+<p class="lead">“आज रात आपकी बिजली काट दी जाएगी।” A threat arrives by text. By the time a payment screen appears, the user may believe they are restoring a service or collecting a refund. How can a phone interrupt that decision in the few seconds before approval?</p>
+<h3>Enhanced problem statement</h3>
+<p>Build a privacy-preserving assistant that reads a message the user chooses to share in English, Hindi or Hinglish, identifies the action being requested, and checks it against what the user expects to happen to their money. Before approval, explain one concrete risk and one safe next step in the user’s language. It must keep working offline, tolerate code-switching and disguised words, and avoid repeated alarms on receipts, scheduled outages and genuine safety notices.</p>
+<p><b>Design principle</b> · Make the direction of money explicit. Someone waiting for a refund should see that pressing Pay sends money out, even when every word in the note looks innocent. A mandate can authorise future debits.</p>
+</article>
+<div class="split">
+<article class="brief card"><h2>01 · Offline demo</h2>
+<p>Start with the electricity example and switch the warning to Hindi. Compare it with the paid bill receipt. Then choose the refund example, erase the note and set the expectation to receiving money and the action to paying. Simulate approval. The direction mismatch alone pauses the demo.</p>
+<p>Finally, try a shop payment. With sending selected, an ordinary payment can reach a mock review only after the recipient and amount have been independently checked.</p></article>
+<article class="brief card"><h2>02 · How it works</h2>
+<p>Normalise Unicode and common spelling tricks. Score hashed character sequences of three to five characters using a 32 KiB quantised logistic model. Check combinations such as a threat plus a call request, or a promised refund plus QR scanning.</p>
+<p>Only explicit patterns or a payment conflict can trigger high risk. A model score of at least 0.80 with supporting cues can prompt caution. A quiet result cannot authenticate the sender.</p></article>
+</div>
+<article class="brief card">
+<h2>03 · Synthetic audit of impersonation and OTP requests</h2>
+<p>The first revision used 18 development probes. We then compared it with the original on 48 synthetic messages. After a separate user report, we added a caution for requests to share numbered codes and replayed those 48 messages. A separate set of 24 synthetic messages tests the follow-up change.</p>
+<table><thead><tr><th>Both warning levels</th><th>Original</th><th>v1.2</th></tr></thead><tbody><tr><td>Impersonation warnings</td><td>0 of 12</td><td>9 of 12</td></tr><tr><td>OTP warnings</td><td>4 of 12</td><td>11 of 12</td></tr><tr><td>False alarms in retest</td><td>2 of 24</td><td>2 of 24</td></tr><tr><td>Separate code requests</td><td>4 of 12</td><td>9 of 12</td></tr><tr><td>Separate code false alarms</td><td>2 of 12</td><td>4 of 12</td></tr></tbody></table>
+<p>In the 48-message retest, high risk alone caught 9 of 24 scams with one false alarm. All nine impersonation warnings were cautions. On the 24 fresh code examples, counting both levels gave 69.2% precision and 75% recall. Ordinary numbers can cause false alarms. Indirect requests can slip through. The author of the rules also wrote the examples. These are not field results.</p></article>
+<article class="brief card"><h2>04 · Proposed partnership</h2>
+<h3>Partner and commercial model</h3>
+<p>Start with one UPI payments app and its sponsor bank. The app supplies trusted action, amount and recipient fields and controls the approval screen. The bank adjudicates fraud reports and supports disputes. Shield supplies a versioned on-device library, language updates and evaluation tools. Propose a fixed pilot fee, then license per active protected user with service and quality targets. No customer data sales.</p>
+<h3>Integration and latency</h3>
+<p>Offer an opt-in Share to Shield action for selected SMS or WhatsApp text. Inside the partner app, run the check just before confirmation. Read transaction fields from the host, never from a sender’s note. Invalidate checks when a request changes. Preserve the bank’s existing controls on timeout. Target p95 under 50 ms for inference and under 150 ms until a visible warning on a budget Android phone.</p>
+<p>Measure this version on low-memory phones with a cold app, 4,096-character inputs and no connectivity.</p>
+<h3>Privacy and abuse prevention</h3>
+<p>The demo takes pasted text, runs in memory and stores no scan history. It cannot monitor WhatsApp, intercept payments or authenticate a link. A production pilot should avoid inbox, accessibility and contact permissions. Keep message text, numbers and payment identifiers on the device. Allow only opt-in aggregate outcome counts with small cohorts suppressed. Rotate signed rule bundles with a rollback switch. Require independent security, accessibility and privacy reviews.</p>
+<h3>Six-week pilot proposal</h3>
+<p>Weeks 1–2 cover bilingual usability sessions and shadow evaluation. Weeks 3–4 compare normal safety messaging with an extra advisory in a consenting cohort. Keep existing protections in both arms. Weeks 5–6 review confirmed losses, false pauses, time to completion and opt-outs by language. Extend the pilot if evidence is sparse.</p>
+<p>Proposed release gates include at least 90% recall per language, under 0.5% strong false alarms and less than a one percentage point drop in legitimate payment completion. Require confidence bounds, at least 300 independently labelled scams and 3,000 legitimate examples per language before deciding. Roll back for excessive friction or uneven language performance. The prototype has not met these gates.</p>
+</article>
+<article class="brief card"><h2>Evidence and reporting</h2>
+<p>The <a target="_blank" rel="noreferrer" href="https://rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf">RBI BE(A)WARE booklet</a> and <a target="_blank" rel="noreferrer" href="https://www.npci.org.in/fraud-awareness">NPCI fraud awareness guidance</a> inform the PIN, QR and payment checks. The <a target="_blank" rel="noreferrer" href="https://sancharsaathi.gov.in/SancharSaathiDocuments/ImportantDocuments/Press%20Release-DoT%20takes%20action%20against%20Electricity%20KYC%20Update%20Scam.pdf">Department of Telecommunications electricity KYC advisory</a> informs the opening scenario.</p>
+<p>If money has been lost, <a href="https://rbi.org.in/commonman/images/FAME202426022024.pdf#page=34" target="_blank" rel="noreferrer">notify the bank immediately</a>, call 1930 in India and file a complaint with the <a target="_blank" rel="noreferrer" href="https://cybercrime.gov.in/">National Cyber Crime Reporting Portal</a>.</p>
+<p>The independent English baseline used Almeida and Hidalgo’s <a target="_blank" rel="noreferrer" href="https://archive.ics.uci.edu/dataset/228/sms%2Bspam%2Bcollection">UCI SMS Spam Collection</a> (CC BY 4.0). Multinomial Naive Bayes scored 97.9% precision and 90.8% recall on 1,108 held-out records for spam classification. Different labels and data prevent comparison with UPI scam scores.</p></article>

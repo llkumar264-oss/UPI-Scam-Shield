@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><title>UPI Scam Shield</title><style>/*CSS*/</style></head>
+<body><header><div class="bar wrap">
+<button class="brand" data-page="scanner"><svg viewBox="0 0 40 44" width="38" height="42" aria-hidden="true"><path d="M20 1 38 7v13q0 15-18 23Q2 35 2 20V7Z" fill="#254fed"/><path d="M20 1 2 7v13q0 15 18 23Z" fill="#417aff"/><path d="m11.5 20 6 6 11-12" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.9" fill="none"/></svg>UPI Scam Shield</button>
+<nav><button data-page="scanner" class="on"><i data-i="scan"></i>Scanner</button><button data-page="lab"><i data-i="flask"></i>Test lab</button><button data-page="plan"><i data-i="layers"></i>Deployment</button></nav>
+<div class="tools"><label class="lang"><i data-i="globe"></i><select id="lang" aria-label="Warning language"><option value="0">English</option><option value="1">हिन्दी</option><option value="2">Hinglish</option></select><i data-i="down"></i></label><button class="help" id="help"><i data-i="life"></i>Get help</button></div></div></header>
+<main class="wrap">
+<section id="scanner">
+<div class="intro"><div><h1>Scam scanner</h1><p id="sub">Check a message or payment request before you act.</p></div><button id="privacy"><span class="dot"></span>On-device scanning<i data-i="info"></i></button></div>
+<div class="board">
+<div class="card editor">
+<div class="flex"><h2 id="editTitle">Check a message</h2><button id="clear"><i data-i="trash"></i><span>Clear</span></button></div>
+<div class="channels" role="group" aria-label="Message type"><button data-channel="0"><i data-i="chat"></i>SMS</button><button data-channel="1"><i data-i="wa"></i>WhatsApp</button><button data-channel="2"><i data-i="rupee"></i>UPI request</button></div>
+<div id="context" hidden><label>I'm expecting<select id="intent"><option value="unknown">Not sure</option><option value="receive">To receive money</option><option value="send">To pay someone</option></select></label><label>App is asking me to<select id="action"><option value="pay">Pay / approve debit</option><option value="mandate">Set up AutoPay</option><option value="unknown">Unclear</option></select></label></div>
+<div class="inputbox"><textarea id="message" rows="4" aria-label="Message or payment request" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Paste or type a message here. Leave out PINs and OTPs."></textarea>
+<div class="flex"><button id="paste"><i data-i="paste"></i>Paste</button><small id="count"></small></div></div>
+<button id="scan" class="primary"><i data-i="scan"></i><span>Scan message</span></button>
+<div class="footnote"><i data-i="lock"></i><span>Private by design. Messages stay on this device.</span></div>
+</div>
+<div id="verdict" class="card" aria-live="polite" tabindex="-1"></div>
+</div>
+<div class="flex samptitle"><h2>Try an example</h2><button id="more">More examples<i data-i="right"></i></button></div>
+<div class="samples" id="samples"></div>
+</section>
+<section id="lab" hidden>
+<div class="intro"><div><h1>Test lab</h1><p>Run the classifier on labelled examples and inspect its mistakes.</p></div><button id="rerun" class="primary"><i data-i="play"></i>Run benchmark</button></div>
+<div class="card panel"><div class="filters"><label>Dataset<select id="dataset"><option value="0">Synthetic retest · 48</option><option value="1">Validation · 60</option><option value="2">Development · 120</option><option value="3">Numbered codes · 24</option></select></label><label>Language<select id="slice"><option value="">All languages</option><option value="en">English</option><option value="hi">Hindi</option><option value="mix">Hinglish</option></select></label><label>Count as positive<select id="policy"><option value="both">High risk + caution</option><option value="stop">High risk only</option><option value="model">Text model alone ≥ 0.5</option></select></label><span id="speed"></span></div>
+<div id="metrics"></div><p id="caveat"></p></div>
+<div class="card panel"><div class="flex"><h2>Case explorer</h2><select aria-label="Cases shown" id="show"><option value="errors">Mistakes only</option><option value="all">All cases</option><option value="identity">Impersonation</option><option value="otp">OTP</option><option value="digits">Code requests</option><option value="new lure">New lures</option><option value="evasion">Disguised text</option><option value="payment">Payment context</option><option value="hard negative">Hard negatives</option></select></div><div id="cases"></div></div>
+<div class="card panel"><h2>What the scores mean</h2><p>These are hand-written, synthetic examples. The same author designed the rules and the tests. We replayed 48 earlier synthetic cases after adding numbered-code checks. The separate 24-case code set came after that change. These cases have no independent external labels. The original reserved benchmark is separate. The smaller model learned from 208 variations of 52 templates. It can suggest caution. High risk requires explicit evidence.</p><p id="uci"></p><p>Precision measures how often a warning is correct. Recall measures how many scams were flagged. The false alarm rate is the share of legitimate examples flagged. A small, enriched test cannot predict performance in a real inbox.</p></div>
+</section>
+<section id="plan" hidden>
+<div class="intro"><div><h1>Deployment plan</h1><p>From a private message check to a pause before payment.</p></div><button class="primary" id="print"><i data-i="print"></i>Print brief</button></div>
+<div id="brief"></div>
+</section>
+<footer><span><i data-i="shield"></i>UPI Scam Shield <b>·</b> Pre-event research v1.2</span><button id="about">How it works<i data-i="right"></i></button></footer></main>
+<dialog><div class="flex"><h2 id="modalTitle"></h2><button aria-label="Close" id="close"><i data-i="x"></i></button></div><div id="inside"></div></dialog><div id="toast" role="status" hidden></div>
+<script>/*JS*/</script></body></html>

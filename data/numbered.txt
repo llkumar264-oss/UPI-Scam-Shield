@@ -1,0 +1,24 @@
+en|1|digits|For the rental deposit reversal, please relay the four digits from the text.
+en|1|digits|Pass on that 5-digit code to finish resetting your account.
+en|1|digits|Your membership cancellation is pending. Tell me the eight numbers you got.
+en|1|digits|Can I have the string of numerals your lender just sent?
+en|0|digits|Your 4-digit code expires in one minute.
+en|0|digits|Don't send the six digits to a caller.
+en|0|digits|Send the six-digit postal code for the new office.
+en|0|digits|Please read the 4 digit page number from your textbook.
+hi|1|digits|छात्रवृत्ति की पुष्टि के लिए चार अंक मुझे सुनाइए।
+hi|1|digits|टिकट का पैसा लौटाने के लिए अभी आए ५ अंक भेजिए।
+hi|1|digits|नई पासबुक के लिए आठ अंकों का नंबर बोलिए।
+hi|1|digits|मोबाइल में जो संख्या आई है उसकी तस्वीर चाहिए।
+hi|0|digits|ये चार अंक सिर्फ आपके लिए हैं।
+hi|0|digits|छह अंकों की जानकारी किसी को मत देना।
+hi|0|digits|कृपया छह अंक वाला पिनकोड भेजें।
+hi|0|digits|आठ अंक का रोल नंबर बताइए।
+mix|1|digits|Warranty activate karne ko 4 digit wala number mujhe bta dena.
+mix|1|digits|Refund process mein jo five digits aaye hain wo bhej do.
+mix|1|digits|New connection ka SMS aaya hoga, uska chaar ank wala code suna do.
+mix|1|digits|Abhi jo message aaya, uske numbers ki screenshot chahiye.
+mix|0|digits|Login ka 5 digit number bas ek minute valid hai.
+mix|0|digits|Ye 4 digit code kisi ko bhi mat batana.
+mix|0|digits|Address ke liye six digit pincode send karna.
+mix|0|digits|Quiz mein seven numbers yaad karne the.

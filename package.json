@@ -1,0 +1,11 @@
+{
+ "name":"upi-scam-shield",
+ "private":true,
+ "version":"1.2.0",
+ "engines":{"node":">=20"},
+ "scripts":{
+  "build":"node train.js && node build.js && node export.js",
+  "test":"node test/regression.js && node test/gate.js && node test/audit.js && node test/audit.js --numbered && node test/courier.js && node test/ui-check.js"
+ }
+}
+

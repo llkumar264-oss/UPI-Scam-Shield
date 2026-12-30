@@ -1,0 +1,1 @@
+const {analyze}=require('../src/engine'),{casesFrom}=require('../src/metrics');for(const c of casesFrom(require('fs').readFileSync('data/probes.txt','utf8'))){const r=analyze(c.text);console.log(c.id,c.lang,c.y,r.level,r.kind,r.reasons.join(','))}
